@@ -89,6 +89,7 @@ To improve my Data Structures and Algorithms skills through consistent practice.
 | [0171-excel-sheet-column-number](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/0171-excel-sheet-column-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1201-ugly-number-iii](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3360-stone-removal-game](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/3360-stone-removal-game) |
@@ -265,10 +266,12 @@ To improve my Data Structures and Algorithms skills through consistent practice.
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Binary Search
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
 | [3934-smallest-unique-subarray](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/3934-smallest-unique-subarray) |
 ## Rolling Hash
 |  |
@@ -282,4 +285,24 @@ To improve my Data Structures and Algorithms skills through consistent practice.
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/3934-smallest-unique-subarray) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
