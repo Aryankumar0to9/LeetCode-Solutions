@@ -70,6 +70,7 @@ To improve my Data Structures and Algorithms skills through consistent practice.
 | [0125-valid-palindrome](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
 | [0680-valid-palindrome-ii](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/0680-valid-palindrome-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
+| [2486-append-characters-to-string-to-make-subsequence](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
@@ -84,6 +85,7 @@ To improve my Data Structures and Algorithms skills through consistent practice.
 | [1202-smallest-string-with-swaps](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2486-append-characters-to-string-to-make-subsequence](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -239,6 +241,7 @@ To improve my Data Structures and Algorithms skills through consistent practice.
 |  |
 | ------- |
 | [0680-valid-palindrome-ii](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/0680-valid-palindrome-ii) |
+| [2486-append-characters-to-string-to-make-subsequence](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
