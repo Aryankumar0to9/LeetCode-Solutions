@@ -83,6 +83,7 @@ To improve my Data Structures and Algorithms skills through consistent practice.
 | [0171-excel-sheet-column-number](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/0171-excel-sheet-column-number) |
 | [0680-valid-palindrome-ii](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/0680-valid-palindrome-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
+| [1957-delete-characters-to-make-fancy-string](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/1957-delete-characters-to-make-fancy-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/2486-append-characters-to-string-to-make-subsequence) |
