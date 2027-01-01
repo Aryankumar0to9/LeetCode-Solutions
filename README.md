@@ -300,6 +300,7 @@ To improve my Data Structures and Algorithms skills through consistent practice.
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
 | [3934-smallest-unique-subarray](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/3934-smallest-unique-subarray) |
 ## Rolling Hash
@@ -358,4 +359,8 @@ To improve my Data Structures and Algorithms skills through consistent practice.
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Aryankumar0to9/LeetCode-Solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
